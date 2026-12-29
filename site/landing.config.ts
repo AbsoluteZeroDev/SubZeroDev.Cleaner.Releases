@@ -123,7 +123,7 @@ export default defineLandingPage({
         title: "SubZeroDev Cleaner: a Windows disk cleaner that shows what it will remove",
         description:
           "Preview every file and registry entry before anything is removed. Free preview for Windows 10 and 11, with no nag screens and no data collection.",
-        canonical: "https://cleaner.subzerodev.com/",
+        canonicalUrl: "https://cleaner.subzerodev.com/",
       },
     },
   ],
